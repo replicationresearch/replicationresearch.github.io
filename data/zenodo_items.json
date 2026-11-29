@@ -14,7 +14,7 @@
   "belongsTo": null,
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24528298",
-  "downloads": 2,
+  "downloads": 6,
   "fullTitle": "Replication Research Review Report for:  Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "review",
   "recordId": "24528298",
@@ -38,7 +38,7 @@
   },
   "date": "2026-11-16",
   "doi": "10.5281/zenodo.24292480",
-  "downloads": 5,
+  "downloads": 8,
   "fullTitle": "Reproducibility Certificate for Kaicher et al., 2026",
   "kind": "certificate",
   "recordId": "24292480",
@@ -65,7 +65,7 @@
   },
   "date": "2026-11-16",
   "doi": "10.5281/zenodo.24292040",
-  "downloads": 5,
+  "downloads": 7,
   "fullTitle": "Replication Research Review Report for: Are Redundant Labels Helpful during Category Learning?",
   "kind": "review",
   "recordId": "24292040",
@@ -157,7 +157,7 @@
   "recordId": "21807707",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/21807707",
-  "views": 79
+  "views": 80
  },
  {
   "authors": [
