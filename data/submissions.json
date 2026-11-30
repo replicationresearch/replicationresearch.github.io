@@ -188,6 +188,13 @@
    "month": "2026-11",
    "publishedDoi": "",
    "status": "underReview"
+  },
+  {
+   "date": "2026-11-28",
+   "id": "27",
+   "month": "2026-11",
+   "publishedDoi": "",
+   "status": "underReview"
   }
  ],
  "monthly": {
@@ -204,7 +211,7 @@
   "2026-08": 0,
   "2026-09": 2,
   "2026-10": 6,
-  "2026-11": 6
+  "2026-11": 7
  },
  "monthlyByStatus": {
   "2025-10": {
@@ -288,15 +295,15 @@
   "2026-11": {
    "declined": 1,
    "published": 0,
-   "underReview": 5,
+   "underReview": 6,
    "withdrawn": 0
   }
  },
  "statusCounts": {
   "declined": 5,
   "published": 6,
-  "underReview": 15,
+  "underReview": 16,
   "withdrawn": 1
  },
- "total": 27
+ "total": 28
 }

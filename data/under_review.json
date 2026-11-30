@@ -4,6 +4,25 @@
   "authors": [
    {
     "affiliation": "",
+    "name": "Lee",
+    "orcid": ""
+   }
+  ],
+  "handlingEditor": "not yet assigned",
+  "id": "27",
+  "laySummary": "",
+  "preprintUrl": "https://doi.org/20.500.14332/62226.2",
+  "prereviewUrl": "https://prereview.org/preprints/doi-20.500.14332-62226.2/write-a-prereview",
+  "pubpeerUrl": "",
+  "status": "Initial Editorial Assessment",
+  "submissionDate": "2026-11-28",
+  "title": "Lee Lonelihood"
+ },
+ {
+  "abstractHtml": "",
+  "authors": [
+   {
+    "affiliation": "",
     "name": "Klünter",
     "orcid": ""
    }
@@ -14,7 +33,7 @@
   "preprintUrl": "",
   "prereviewUrl": "",
   "pubpeerUrl": "",
-  "status": "Initial Editorial Assessment",
+  "status": "Editorial Assignment",
   "submissionDate": "2026-11-25",
   "title": "Klünter Like Me"
  },
