@@ -3,7 +3,14 @@
   "authors": [
    "Lukas Wallrich"
   ],
-  "belongsTo": null,
+  "belongsTo": {
+   "categories": [
+    "Sociology"
+   ],
+   "section": "Reproductions (same data)",
+   "title": "Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
+   "urlPath": "9580"
+  },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24529001",
   "downloads": 0,
@@ -26,7 +33,14 @@
    "Matilda Wechsler",
    "Lukas Röseler"
   ],
-  "belongsTo": null,
+  "belongsTo": {
+   "categories": [
+    "Sociology"
+   ],
+   "section": "Reproductions (same data)",
+   "title": "Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
+   "urlPath": "9580"
+  },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24528298",
   "downloads": 6,
