@@ -626,7 +626,7 @@ def _extract_declarations(body, authors):
         elif re.match(r"(?i)^(author\s+)?contributions?(\s+statement)?$|^credit", title):
             kind = "contrib"
         else:
-            if re.search(r"(?i)data\s+availab|open research practices", title):
+            if re.search(r"(?i)data\s+availab|availability\s+of\s+data|open research practices", title):
                 sec.set("sec-type", "data-availability")
             elif re.search(r"(?i)\bAI\b.*(use|statement)|generative", title):
                 sec.set("sec-type", "ai-use-statement")
