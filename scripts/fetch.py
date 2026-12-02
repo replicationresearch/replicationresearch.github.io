@@ -9,7 +9,7 @@ Sources:
   * GoatCounter API (optional,
     GOATCOUNTER_API_TOKEN)      -> mirror-page view counts (see base.html for
                                    the tracking snippet)
-  * Editors' Google Sheet (view-only CSV export) + Crossref
+  * Editors' Google Sheet (view-only CSV export) and preprint metadata
                                  -> the home page's "Under Review" list
   * PDF galleys                 -> mirrored into assets/pdf/ so the GitHub
                                    Pages site can render them same-origin with
@@ -43,6 +43,7 @@ content that shrank on purpose.
 
 import datetime
 import hashlib
+import html
 import json
 import os
 import re
@@ -1070,9 +1071,9 @@ def fetch_submission_stats():
 # ---------------------------------------------------------------------------
 # "Under Review" home-page list: manually maintained by the editors in a
 # Google Sheet (view-only link), read back via its CSV export - no API key
-# needed since it's shared as "anyone with the link can view". Author names
-# for entries with a preprint DOI are resolved via Crossref; entries without
-# a DOI fall back to the sheet's own "First Author" column.
+# needed since it's shared as "anyone with the link can view". Preprint
+# metadata comes from DOI registries or Penn ScholarlyCommons when linked.
+# The sheet supplies fallback titles and first authors.
 # ---------------------------------------------------------------------------
 
 SHEET_ID = "1aayvi3FR25suhT_DNPQXsef6YObErgIF1iGP6OS1R-w"
@@ -1080,6 +1081,10 @@ SHEET_TAB = "Submissions"
 SHEET_CSV_URL = ("https://docs.google.com/spreadsheets/d/%s/gviz/tq"
                   "?tqx=out:csv&sheet=%s" % (SHEET_ID, SHEET_TAB))
 CROSSREF_MAILTO = "contact@replicationresearch.org"
+PENN_REPOSITORY = "https://repository.upenn.edu"
+PENN_HANDLE_RE = re.compile(
+    r"(?:https?://(?:(?:dx\.)?doi\.org|hdl\.handle\.net|repository\.upenn\.edu/handle)/)?"
+    r"(20\.500\.14332/\d+(?:\.\d+)?)", re.IGNORECASE)
 
 
 def _unescape_fully(s):
@@ -1091,7 +1096,6 @@ def _unescape_fully(s):
     leaving "&amp;" as visible text; looping to a fixed point resolves any
     depth of accidental double-encoding.
     """
-    import html
     prev = None
     while prev != s:
         prev = s
@@ -1099,13 +1103,8 @@ def _unescape_fully(s):
     return s
 
 
-def _doi_lookup_get(url, params=None):
-    """GET for an optional DOI-metadata lookup. A 404 here is a real,
-    final answer ("this registration agency doesn't have this DOI"), not
-    a transient failure - unlike fetch.py's other requests, it must not
-    be retried as if it were one. Only actual network/server errors get a
-    couple of quick retries.
-    """
+def _preprint_lookup_get(url, params=None):
+    """GET optional preprint metadata, with retries for transient failures."""
     last = None
     for attempt in range(2):
         _throttle()
@@ -1122,7 +1121,7 @@ def _doi_lookup_get(url, params=None):
         last = "HTTP %s" % r.status_code
         time.sleep(2)
     if last:
-        print("  DOI metadata lookup failed for %s: %s" % (url, last),
+        print("  preprint metadata lookup failed for %s: %s" % (url, last),
               file=sys.stderr)
     return None
 
@@ -1153,8 +1152,8 @@ def _clean_abstract_html(raw):
 
 
 def _crossref_lookup(doi):
-    r = _doi_lookup_get("https://api.crossref.org/works/%s" % doi,
-                        {"mailto": CROSSREF_MAILTO})
+    r = _preprint_lookup_get("https://api.crossref.org/works/%s" % doi,
+                            {"mailto": CROSSREF_MAILTO})
     if r is None:
         return None
     msg = r.json().get("message", {})
@@ -1178,7 +1177,7 @@ def _datacite_lookup(doi):
     shape as _crossref_lookup so callers don't need to care which agency
     actually had it.
     """
-    r = _doi_lookup_get("https://api.datacite.org/dois/%s" % doi)
+    r = _preprint_lookup_get("https://api.datacite.org/dois/%s" % doi)
     if r is None:
         return None
     attrs = (r.json().get("data") or {}).get("attributes", {})
@@ -1214,6 +1213,43 @@ def _doi_metadata(doi):
     handled by the caller).
     """
     return _crossref_lookup(doi) or _datacite_lookup(doi)
+
+
+def _doi_is_missing(doi):
+    """Hide a broken link only when the DOI resolver confirms a 404."""
+    url = "https://doi.org/" + urllib.parse.quote(doi, safe="/")
+    _throttle(url)
+    try:
+        return session.head(url, timeout=(5, 10)).status_code == 404
+    except requests.RequestException:
+        return False
+
+
+def _penn_handle_metadata(handle):
+    """Read the public DSpace metadata for the exact linked preprint version."""
+    r = _preprint_lookup_get(PENN_REPOSITORY + "/server/api/pid/find", {"id": handle})
+    if r is None:
+        return None
+    try:
+        item = r.json()
+    except ValueError:
+        return None
+    if (item.get("handle") != handle or not item.get("inArchive")
+            or not item.get("discoverable") or item.get("withdrawn")):
+        return None
+
+    metadata = item.get("metadata", {})
+    title = next((v["value"] for v in metadata.get("dc.title", [])), "")
+    abstract = next((v["value"] for v in metadata.get("dc.description.abstract", [])), "")
+    authors = []
+    for author in metadata.get("dc.contributor.author", []):
+        name = author["value"].strip()
+        if name:
+            family, _, given = name.partition(", ")
+            authors.append({"name": (given + " " + family).strip(),
+                            "affiliation": "", "orcid": ""})
+    return {"title": title, "authors": authors,
+            "abstract": "<p>%s</p>" % html.escape(abstract) if abstract else ""}
 
 
 def _parse_sheet_date(raw):
@@ -1275,25 +1311,39 @@ def fetch_under_review():
         fallback_title = re.sub(r"^\d+\s*", "", folder).strip() or folder
         first_author = (row.get("First Author") or "").strip()
 
-        doi_url = (row.get("Preprint") or "").strip()
-        doi = re.sub(r"^https?://(dx\.)?doi\.org/", "", doi_url)
-        doi_meta = _doi_metadata(doi) if doi else None
-        if doi and doi_meta is None:
-            print("  no Crossref/DataCite record for preprint DOI %s "
-                  "(submission %s) - check it resolves at https://doi.org/%s"
-                  % (doi, sub_id, doi), file=sys.stderr)
+        preprint = (row.get("Preprint") or "").strip()
+        preprint_url = _doi_or_url(preprint)
+        doi = _bare_doi(preprint)
+        prereview_url = ""
+        preprint_meta = None
+        if match := PENN_HANDLE_RE.fullmatch(preprint):
+            handle = match[1]
+            preprint_url = "https://hdl.handle.net/" + handle
+            preprint_meta = _penn_handle_metadata(handle)
+            if preprint_meta is None:
+                print("  no Penn repository metadata for Handle %s (submission %s)"
+                      % (handle, sub_id), file=sys.stderr)
+        elif re.fullmatch(r"10\.\d{4,}/\S+", doi):
+            preprint_meta = _doi_metadata(doi)
+            prereview_url = _prereview_url(doi)
+            if preprint_meta is None:
+                print("  no Crossref/DataCite record for preprint DOI %s "
+                      "(submission %s) - check it resolves at https://doi.org/%s"
+                      % (doi, sub_id, doi), file=sys.stderr)
+                if _doi_is_missing(doi):
+                    preprint_url = prereview_url = ""
 
         entries.append({
             "id": sub_id,
-            "title": (doi_meta or {}).get("title") or fallback_title
+            "title": (preprint_meta or {}).get("title") or fallback_title
                      or "Untitled submission",
-            "authors": (doi_meta or {}).get("authors")
+            "authors": (preprint_meta or {}).get("authors")
                        or ([{"name": first_author, "affiliation": "", "orcid": ""}]
                            if first_author else []),
-            "preprintUrl": doi_url,
-            "prereviewUrl": _prereview_url(doi) if doi else "",
+            "preprintUrl": preprint_url,
+            "prereviewUrl": prereview_url,
             "pubpeerUrl": (row.get("PubPeer Comments") or "").strip(),
-            "abstractHtml": (doi_meta or {}).get("abstract") or "",
+            "abstractHtml": (preprint_meta or {}).get("abstract") or "",
             "laySummary": (row.get("Lay Summary") or "").strip(),
             "status": status,
             "handlingEditor": (row.get("Handling Editor") or "").strip(),

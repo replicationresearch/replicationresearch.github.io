@@ -1,41 +1,86 @@
 [
  {
-  "abstractHtml": "",
+  "abstractHtml": "<p>Loneliness has been a prevalent problem for older adults in the United States, and it continues to threaten the well-being of older adults as that population reaches historic sizes.  Loneliness is a growing population problem. In 2009, Theeke found almost 1 in 5 older Americans was lonely. Marital status and health factors predicted loneliness but other key variables, somewhat unexpectedly, did not. In this study, we replicate Theeke (2009)’s findings using 2020 data from the Health and Retirement Study. We sought to understand whether Theeke’s (2009) findings stand up over time given administrative changes to the parent study and changes in population factors. The current study’s findings have implications for efforts to replicate extant science and for understanding, what has been called, the loneliness epidemic in older Americans.</p>",
   "authors": [
    {
     "affiliation": "",
-    "name": "Lee",
+    "name": "Daniel S. Lee",
+    "orcid": ""
+   },
+   {
+    "affiliation": "",
+    "name": "Patrick C. Arp",
+    "orcid": ""
+   },
+   {
+    "affiliation": "",
+    "name": "Chuxuan Sun",
+    "orcid": ""
+   },
+   {
+    "affiliation": "",
+    "name": "Sheel Trivedi",
+    "orcid": ""
+   },
+   {
+    "affiliation": "",
+    "name": "Emily Yam",
+    "orcid": ""
+   },
+   {
+    "affiliation": "",
+    "name": "Shana D. Stites",
     "orcid": ""
    }
   ],
   "handlingEditor": "not yet assigned",
   "id": "27",
   "laySummary": "",
-  "preprintUrl": "https://doi.org/20.500.14332/62226.2",
-  "prereviewUrl": "https://prereview.org/preprints/doi-20.500.14332-62226.2/write-a-prereview",
+  "preprintUrl": "https://hdl.handle.net/20.500.14332/62226.2",
+  "prereviewUrl": "",
   "pubpeerUrl": "",
   "status": "Initial Editorial Assessment",
   "submissionDate": "2026-11-28",
-  "title": "Lee Lonelihood"
+  "title": "Replication Study: Predictors of Loneliness in U.S. Adults Over Age Sixty-Five"
  },
  {
-  "abstractHtml": "",
+  "abstractHtml": "<p>The original study by Brough et al. (2024) investigates how social biases may influence automatic word retrieval mechanisms during sentence production. Across several experimental studies, the authors observe significant ‘like me’ effects, whereby speakers preferentially mention people who share their own race and gender first and faster than out‑group members. Psycholinguistic manipulations show that the effect does not vary across grammatical constructions. We conducted a computational reproduction using the authors’ original raw data and R scripts and performed multiple robustness checks (alternative model specifications, alternative exclusion criteria, etc.). We conclude that the findings reported in Brough et al. (2024) are computationally reproducible using the authors’ original scripts with some minor adjustments and additions. We also found them to be robust to our modifications. However, the reported effects supporting the paper’s main claims are very small, which the article does not make sufficiently clear and no correction for multiple testing appears to have been applied. Moreover, the reported analyses for Studies 2 and 3 differ considerably from the preregistered ones and the key multi-study analysis does not appear to have been preregistered. To facilitate future repetitive research and cumulative endeavours, we formulate a number of recommendations including clearly distinguishing confirmatory from exploratory analyses, transparently reporting deviations from preregistered analysis plans, and consistently reporting effect sizes in interpretable units.</p>",
   "authors": [
    {
     "affiliation": "",
-    "name": "Klünter",
-    "orcid": ""
+    "name": "Marie Klünter",
+    "orcid": "0009-0005-6348-2400"
+   },
+   {
+    "affiliation": "",
+    "name": "Rose Hörsting",
+    "orcid": "0009-0004-6920-712X"
+   },
+   {
+    "affiliation": "",
+    "name": "Luca Leppert",
+    "orcid": "0009-0000-1573-6342"
+   },
+   {
+    "affiliation": "",
+    "name": "Gina Reinhard",
+    "orcid": "0009-0001-2554-9070"
+   },
+   {
+    "affiliation": "",
+    "name": "Elen Le Foll",
+    "orcid": "0000-0002-5839-8010"
    }
   ],
   "handlingEditor": "not yet assigned",
   "id": "26",
   "laySummary": "",
-  "preprintUrl": "",
-  "prereviewUrl": "",
+  "preprintUrl": "https://doi.org/10.5281/zenodo.24526241",
+  "prereviewUrl": "https://prereview.org/preprints/doi-10.5281-zenodo.24526241/write-a-prereview",
   "pubpeerUrl": "",
   "status": "Editorial Assignment",
   "submissionDate": "2026-11-25",
-  "title": "Klünter Like Me"
+  "title": "Testing the reproducibility and robustness of \"Cognitive causes of 'like me' race and gender biases in human language production\""
  },
  {
   "abstractHtml": "<p>Simmons, Nelson, and Simonsohn (2011) proposed disclosure-based practices — a priori power analyses, full reporting of conditions and exclusions, results reported with and without exclusions applied — as a remedy for the replication crisis. Following these practices explicitly, our lab attempted to publish an online replication and extension of our earlier PNAS findings on image size and memory, expecting that doing so would make publication straightforward. It did not. Nine submissions over 2.5 years were unsuccessful (eight rejections and one withdrawal), largely on the grounds that a transparent, successful replication lacked sufficient theoretical novelty to warrant publication on its own; it was accepted only after this framing was substantially minimized in favor of additional analyses and an alternative theoretical framework. Here, I reflect on this experience, raise open questions about whether the field's evaluation of replications has kept pace with its stated commitment to them, and offer recommendations for future practices.</p>",
@@ -68,15 +113,15 @@
   "handlingEditor": "Ingmar Visser",
   "id": "24",
   "laySummary": "",
-  "preprintUrl": "https://doi.org/10.5281/zenodo.24321381",
-  "prereviewUrl": "https://prereview.org/preprints/doi-10.5281-zenodo.24321381/write-a-prereview",
+  "preprintUrl": "",
+  "prereviewUrl": "",
   "pubpeerUrl": "",
   "status": "Pre-Review Revision",
   "submissionDate": "2026-11-17",
   "title": "Shinskey Decalage"
  },
  {
-  "abstractHtml": "",
+  "abstractHtml": "<p>Wabnegger and colleagues proposed that the variables belief in conspiracy theories and alternative medicine are associated with maladaptive emotion regulation, although only the conspiracy belief part was tested in their recent paper (Wabnegger et al., 2024), whereas the alternative medicine part was hypothesized in their preregistration (Wabnegger, 2022). This article presents a reanalysis of their experience-sampling study, examining the robustness of these hypothesized associations with emotion granularity. Across 24 analyses, only two (8%) yielded statistically significant effects consistent with the original hypotheses: Conspiracy belief only showed a statistically significant effect in the reproduced analysis, while beliefs in alternative medicine yielded inconsistent effects. These findings challenge the robustness of the original findings. Small effect sizes and missing data preclude definitive conclusions about null effects. The reanalysis highlights the importance of transparent preregistration and analytical robustness checks when interpreting both confirmatory and exploratory findings and planning future replications.</p>",
   "authors": [
    {
     "affiliation": "",
@@ -87,8 +132,8 @@
   "handlingEditor": "Sebastian Kurten",
   "id": "22",
   "laySummary": "",
-  "preprintUrl": "https://doi.org/10.5281/zenodo.24164064",
-  "prereviewUrl": "https://prereview.org/preprints/doi-10.5281-zenodo.24164064/write-a-prereview",
+  "preprintUrl": "https://doi.org/10.5281/zenodo.24291181",
+  "prereviewUrl": "https://prereview.org/preprints/doi-10.5281-zenodo.24291181/write-a-prereview",
   "pubpeerUrl": "",
   "status": "Inviting Reviewers",
   "submissionDate": "2026-11-12",

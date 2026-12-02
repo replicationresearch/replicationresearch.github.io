@@ -33,8 +33,9 @@ A beautiful, static, self-updating mirror of the journal
   review. The editors maintain this themselves in a Google Sheet (view-only
   link, read via its CSV export - no credentials needed); a row only shows
   up once its "Stage website" column is filled in, so nothing goes public
-  before an editor chooses to. Titles/authors come from Crossref when a
-  preprint DOI is given, else fall back to the sheet's own columns.
+  before an editor chooses to. Preprint titles, authors, and abstracts come
+  from Crossref, DataCite, or Penn ScholarlyCommons, depending on the link
+  in the "Preprint" column. The sheet supplies fallback titles and first authors.
 
 ## How it works
 
