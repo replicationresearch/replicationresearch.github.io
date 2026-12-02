@@ -127,6 +127,13 @@ FURTHER_PROJECTS = [
         "blurb": "Search any study to see whether it has been replicated, "
                  "powered by FORRT's FLoRA database.",
     },
+    {
+        "title": "FORRT ORE (Open Research Extension)",
+        "img": "project-ore.png",
+        "url": "https://forrt.org/forrt-ore/",
+        "blurb": "A browser extension that shows replications, retractions, "
+                 "PubPeer discussions, and open-access copies as you read.",
+    },
 ]
 
 SUBMISSION_RESOURCES = [
