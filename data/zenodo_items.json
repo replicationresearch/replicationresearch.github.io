@@ -13,7 +13,7 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24529001",
-  "downloads": 8,
+  "downloads": 9,
   "fullTitle": "R2 Reproducibility Certificate (AI) for: Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "certificate",
   "recordId": "24529001",
@@ -43,13 +43,13 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24528298",
-  "downloads": 6,
+  "downloads": 8,
   "fullTitle": "Replication Research Review Report for:  Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "review",
   "recordId": "24528298",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24528298",
-  "views": 16
+  "views": 17
  },
  {
   "authors": [
@@ -100,7 +100,7 @@
   "recordId": "24292040",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24292040",
-  "views": 32
+  "views": 33
  },
  {
   "authors": [
@@ -117,7 +117,7 @@
   "recordId": "24003822",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24003823",
-  "views": 17
+  "views": 18
  },
  {
   "authors": [
@@ -180,7 +180,7 @@
   },
   "date": "2026-08-13",
   "doi": "10.5281/zenodo.21807707",
-  "downloads": 54,
+  "downloads": 55,
   "fullTitle": "R2 Reproducibility Certificate (AI) for: Reproduction and Replication of an Adversarial Stylometry Experiment",
   "kind": "certificate",
   "recordId": "21807707",
