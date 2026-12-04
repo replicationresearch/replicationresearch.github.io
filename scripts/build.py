@@ -544,6 +544,10 @@ def main():
     if os.path.exists(team_path):
         team = team_with_photos(load("team.json"))
 
+    reviewers = []
+    if os.path.exists(os.path.join(DATA, "reviewers.json")):
+        reviewers = load("reviewers.json")
+
     published_extras = {}
     published_extras_path = os.path.join(DATA, "published_extras.json")
     if os.path.exists(published_extras_path):
@@ -756,7 +760,7 @@ def main():
     for page in pages:
         out = os.path.join(*page["slug"].split("/"), "index.html")
         if page["slug"] == "about/editorialTeam" and team.get("sections"):
-            render("team.html", out, page=page, team=team)
+            render("team.html", out, page=page, team=team, reviewers=reviewers)
         elif page["slug"] == "about/submissions":
             guide_html, guide_toc = sectionize_guide(page["html"])
             render("submissions.html", out, page=page,

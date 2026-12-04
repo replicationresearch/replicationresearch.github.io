@@ -37,8 +37,14 @@
   <h2 class="page-heading">{{ page.title }}</h2>
 
   {% for section in team.sections %}
+  {% set collapsed = section.title | lower == 'former members' %}
   <section class="team-section">
+    {% if collapsed %}
+    <details class="team-collapse">
+    <summary><h2 class="team-section-title">{{ section.title }}</h2></summary>
+    {% else %}
     <h2 class="team-section-title">{{ section.title }}</h2>
+    {% endif %}
     {% if section.hasPhotos %}
     <ul class="team-grid">
       {% for m in section.members %}
@@ -62,11 +68,13 @@
     </ul>
     {% endif %}
     {% if section.noteHtml %}<div class="prose team-note">{{ section.noteHtml | safe }}</div>{% endif %}
+    {% if collapsed %}</details>{% endif %}
   </section>
   {% endfor %}
 
   <section class="team-media">
-    <h2 class="team-section-title">R2 Team Media Coverage</h2>
+    <details class="team-collapse">
+    <summary><h2 class="team-section-title">R2 Team Media Coverage</h2></summary>
     <ul class="media-list">
       <li class="media-item">
         <span class="media-date">06/2026</span>
@@ -118,6 +126,23 @@
         </span>
       </li>
     </ul>
+    </details>
   </section>
+
+  {% if reviewers %}
+  <section class="team-reviewers">
+    <h2 class="team-section-title">Reviewers</h2>
+    <div class="prose team-note">
+      <p>Thank you to everyone who has reviewed for Replication Research.
+        These are the reviewers credited on our open
+        <a href="https://zenodo.org/communities/r2/">review reports on Zenodo</a>.</p>
+    </div>
+    <ul class="team-plain reviewer-list">
+      {% for r in reviewers %}
+      <li><span class="team-name">{% if r.orcid %}<a href="https://orcid.org/{{ r.orcid }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</span>{% if r.affiliation %} · <span class="team-affiliation">{{ r.affiliation }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 </div>
 {% endblock %}

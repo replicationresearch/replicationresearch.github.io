@@ -1463,6 +1463,69 @@ def fetch_zenodo_items(articles, under_review):
     return items
 
 
+ZENODO_COMMUNITY_API = "https://zenodo.org/api/communities/r2/records"
+
+
+def _person_key(name):
+    """Order- and accent-insensitive identity of a person: (first given name,
+    last surname token), so "Röseler, Lukas", "Lukas Roeseler" and
+    "Crystal N. Steltenpohl" / "Steltenpohl, Crystal N." compare equal.
+    """
+    tokens = [t for t in re.split(r"[^a-z0-9]+", _team_slug(_flip_name(name))) if t]
+    return (tokens[0], tokens[-1]) if tokens else None
+
+
+def fetch_reviewers(team):
+    """Reviewers credited on the R2 review reports in the Zenodo community
+    (the same source and rule as the r2d2 dashboard's Reviewers tab): the
+    creators of every peer-review record, minus anyone on the editorial team
+    (journal management, editors, advisory board, former members - the
+    editors compile the reports and are credited on all of them). Public
+    Zenodo API, no key and no contact with OJS needed.
+    """
+    print("Fetching reviewers from the Zenodo review reports ...")
+    editors = {_person_key(m["name"])
+               for s in (team or {}).get("sections", []) for m in s["members"]}
+    editors.discard(None)
+    reviewers = {}
+    try:
+        page, total, seen = 1, 0, 0
+        while page <= 20:
+            data = get(ZENODO_COMMUNITY_API,
+                       params={"size": 25, "sort": "newest", "page": page}).json()
+            hits = data.get("hits") or {}
+            total = hits.get("total", 0)
+            records = hits.get("hits") or []
+            seen += len(records)
+            for rec in records:
+                meta = rec.get("metadata") or {}
+                if (meta.get("resource_type") or {}).get("subtype") != "peerreview":
+                    continue
+                if "certificate" in (meta.get("title") or "").lower():
+                    continue  # reproducibility certificates, not reviews
+                for c in meta.get("creators") or []:
+                    name = _flip_name(c.get("name"))
+                    key = _person_key(c.get("name"))
+                    if not name or key in editors:
+                        continue
+                    entry = reviewers.setdefault(key, {
+                        "name": name, "orcid": "", "affiliation": ""})
+                    # The same person may be credited with an ORCID or
+                    # affiliation on one report and without on another.
+                    entry["orcid"] = entry["orcid"] or (c.get("orcid") or "").strip()
+                    entry["affiliation"] = entry["affiliation"] or \
+                        (c.get("affiliation") or "").strip()
+            if not records or seen >= total:
+                break
+            page += 1
+    except Exception as e:  # noqa: BLE001
+        print("  Zenodo reviewers failed: %s" % e, file=sys.stderr)
+        return None
+    out = sorted(reviewers.values(), key=lambda r: r["name"].lower())
+    print("  %d reviewer(s)" % len(out))
+    return out
+
+
 def fetch_published_extras():
     """Per-article extras the editors track in the sheet rather than in OJS
     - peer review report, reproducibility certificate, preregistration,
@@ -1607,6 +1670,9 @@ def main():
     published_extras = fetch_published_extras()
     zenodo_items = fetch_zenodo_items(
         previous["articles"] if _ojs_breaker["tripped"] else articles, under_review)
+    # In degraded mode the freshly parsed team is empty: use the last harvest.
+    reviewers = fetch_reviewers(
+        previous["team"] if _ojs_breaker["tripped"] else team)
 
     def write_sheet_based():
         """The datasets that don't come from OJS (editors' sheet, Zenodo)."""
@@ -1626,6 +1692,10 @@ def main():
             write_json("zenodo_items.json", zenodo_items)
         else:
             print("Keeping previous zenodo_items.json (fetch unavailable).")
+        if reviewers is not None:
+            write_json("reviewers.json", reviewers)
+        else:
+            print("Keeping previous reviewers.json (fetch unavailable).")
 
     if _ojs_breaker["tripped"]:
         # Degraded mode: OJS blocked/unreachable. Keep every OJS-derived file as
