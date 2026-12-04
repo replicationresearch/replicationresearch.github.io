@@ -1070,6 +1070,8 @@ h1, h2, h3, h4 { font-family: var(--serif); line-height: 1.25; color: var(--ink)
 .team-collapse > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .team-reviewers { margin-top: 3rem; }
 .reviewer-list { margin-top: 1.2rem; }
+.reviewer-list .team-name { font-family: var(--serif); font-size: 1.02rem; font-weight: 700; }
+.reviewer-list .team-affiliation { color: var(--ink-soft); font-size: .84rem; font-weight: 400; }
 
 /* Media coverage */
 .team-media { margin-top: 3rem; padding-top: .5rem; }

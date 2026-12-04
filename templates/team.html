@@ -131,7 +131,7 @@
 
   {% if reviewers %}
   <section class="team-reviewers">
-    <h2 class="team-section-title">Reviewers</h2>
+    <h2 class="page-heading">Reviewers</h2>
     <div class="prose team-note">
       <p>Thank you to everyone who has reviewed for Replication Research.
         These are the reviewers credited on our open
@@ -139,7 +139,7 @@
     </div>
     <ul class="team-plain reviewer-list">
       {% for r in reviewers %}
-      <li><span class="team-name">{% if r.orcid %}<a href="https://orcid.org/{{ r.orcid }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</span>{% if r.affiliation %} · <span class="team-affiliation">{{ r.affiliation }}</span>{% endif %}</li>
+      <li><span class="team-name">{% if r.orcid %}<a href="https://orcid.org/{{ r.orcid }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}{% if r.affiliation %} <span class="team-affiliation">({{ r.affiliation }})</span>{% endif %}</span></li>
       {% endfor %}
     </ul>
   </section>
