@@ -34,16 +34,16 @@
     </div>
   </section>
 
-  <h2 class="page-heading">{{ page.title }}</h2>
+  <h2 class="page-heading" id="{{ page.title | slugify }}"><a href="#{{ page.title | slugify }}">{{ page.title }}</a></h2>
 
   {% for section in team.sections %}
   {% set collapsed = section.title | lower == 'former members' %}
   <section class="team-section">
     {% if collapsed %}
     <details class="team-collapse">
-    <summary><h2 class="team-section-title">{{ section.title }}</h2></summary>
+    <summary><h2 class="team-section-title" id="{{ section.title | slugify }}"><a href="#{{ section.title | slugify }}">{{ section.title }}</a></h2></summary>
     {% else %}
-    <h2 class="team-section-title">{{ section.title }}</h2>
+    <h2 class="team-section-title" id="{{ section.title | slugify }}"><a href="#{{ section.title | slugify }}">{{ section.title }}</a></h2>
     {% endif %}
     {% if section.hasPhotos %}
     <ul class="team-grid">
@@ -74,7 +74,7 @@
 
   <section class="team-media">
     <details class="team-collapse">
-    <summary><h2 class="team-section-title">R2 Team Media Coverage</h2></summary>
+    <summary><h2 class="team-section-title" id="r2-team-media-coverage"><a href="#r2-team-media-coverage">R2 Team Media Coverage</a></h2></summary>
     <ul class="media-list">
       <li class="media-item">
         <span class="media-date">06/2026</span>
@@ -131,7 +131,7 @@
 
   {% if reviewers %}
   <section class="team-reviewers">
-    <h2 class="page-heading">Reviewers</h2>
+    <h2 class="page-heading" id="reviewers"><a href="#reviewers">Reviewers</a></h2>
     <div class="prose team-note">
       <p>Thank you to everyone who has reviewed for Replication Research.
         These are the reviewers credited on our open

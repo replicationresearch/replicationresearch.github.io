@@ -687,6 +687,7 @@ def main():
         autoescape=select_autoescape(["html"]),
     )
     env.filters["excerpt"] = excerpt
+    env.filters["slugify"] = slugify
 
     common = {
         "base": BASE,
@@ -1174,6 +1175,11 @@ def excerpt(fragment, length=220):
     text = html.unescape(text)
     text = re.sub(r"\s+", " ", text).strip()
     return text[:length].rsplit(" ", 1)[0] + "…" if len(text) > length else text
+
+
+def slugify(text):
+    """Lowercase URL slug for a heading anchor, matching sectionize_guide."""
+    return re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")
 
 
 def sectionize_guide(page_html):
