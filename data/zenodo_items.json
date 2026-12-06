@@ -19,7 +19,7 @@
   "recordId": "24529001",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/24529001",
-  "views": 9
+  "views": 10
  },
  {
   "authors": [
@@ -43,7 +43,7 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24528298",
-  "downloads": 8,
+  "downloads": 9,
   "fullTitle": "Replication Research Review Report for:  Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "review",
   "recordId": "24528298",
@@ -100,7 +100,7 @@
   "recordId": "24292040",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24292040",
-  "views": 34
+  "views": 35
  },
  {
   "authors": [
@@ -180,13 +180,13 @@
   },
   "date": "2026-08-13",
   "doi": "10.5281/zenodo.21807707",
-  "downloads": 55,
+  "downloads": 56,
   "fullTitle": "R2 Reproducibility Certificate (AI) for: Reproduction and Replication of an Adversarial Stylometry Experiment",
   "kind": "certificate",
   "recordId": "21807707",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/21807707",
-  "views": 82
+  "views": 83
  },
  {
   "authors": [
@@ -212,6 +212,6 @@
   "recordId": "21807854",
   "title": "R2 Review Report",
   "url": "https://zenodo.org/records/21807854",
-  "views": 106
+  "views": 107
  }
 ]
