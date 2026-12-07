@@ -13,7 +13,7 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24529001",
-  "downloads": 10,
+  "downloads": 15,
   "fullTitle": "R2 Reproducibility Certificate (AI) for: Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "certificate",
   "recordId": "24529001",
@@ -43,13 +43,13 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24528298",
-  "downloads": 9,
+  "downloads": 12,
   "fullTitle": "Replication Research Review Report for:  Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "review",
   "recordId": "24528298",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24528298",
-  "views": 20
+  "views": 21
  },
  {
   "authors": [
@@ -67,7 +67,7 @@
   },
   "date": "2026-11-16",
   "doi": "10.5281/zenodo.24292480",
-  "downloads": 8,
+  "downloads": 11,
   "fullTitle": "Reproducibility Certificate for Kaicher et al., 2026",
   "kind": "certificate",
   "recordId": "24292480",
@@ -94,7 +94,7 @@
   },
   "date": "2026-11-16",
   "doi": "10.5281/zenodo.24292040",
-  "downloads": 11,
+  "downloads": 12,
   "fullTitle": "Replication Research Review Report for: Are Redundant Labels Helpful during Category Learning?",
   "kind": "review",
   "recordId": "24292040",
@@ -117,7 +117,7 @@
   "recordId": "24003822",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24003823",
-  "views": 18
+  "views": 19
  },
  {
   "authors": [
@@ -133,13 +133,13 @@
   },
   "date": "2026-08-26",
   "doi": "10.5281/zenodo.22111340",
-  "downloads": 77,
+  "downloads": 79,
   "fullTitle": "R2 Reproducibility Certificate (Human + AI) for: Debunking decreases mistaken causal inferences: A direct replication of Irving et al. (2022)",
   "kind": "certificate",
   "recordId": "22111340",
   "title": "R2 Reproducibility Certificate (Human + AI)",
   "url": "https://zenodo.org/records/22111340",
-  "views": 63
+  "views": 65
  },
  {
   "authors": [
@@ -158,13 +158,13 @@
   },
   "date": "2026-08-26",
   "doi": "10.5281/zenodo.22111148",
-  "downloads": 46,
+  "downloads": 47,
   "fullTitle": "R2 Review Report for: Debunking decreases mistaken causal inferences: A direct replication of Irving et al. (2022)",
   "kind": "review",
   "recordId": "22111148",
   "title": "R2 Review Report",
   "url": "https://zenodo.org/records/22111148",
-  "views": 82
+  "views": 84
  },
  {
   "authors": [
@@ -206,12 +206,12 @@
   },
   "date": "2026-08-05",
   "doi": "10.5281/zenodo.21807854",
-  "downloads": 52,
+  "downloads": 55,
   "fullTitle": "R2 Review Report for: Reproduction and Replication of an Adversarial Stylometry Experiment",
   "kind": "review",
   "recordId": "21807854",
   "title": "R2 Review Report",
   "url": "https://zenodo.org/records/21807854",
-  "views": 107
+  "views": 110
  }
 ]
