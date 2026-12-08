@@ -194,7 +194,7 @@
    "id": "27",
    "month": "2026-11",
    "publishedDoi": "",
-   "status": "underReview"
+   "status": "declined"
   }
  ],
  "monthly": {
@@ -294,9 +294,9 @@
    "withdrawn": 0
   },
   "2026-11": {
-   "declined": 1,
+   "declined": 2,
    "published": 0,
-   "underReview": 6,
+   "underReview": 5,
    "withdrawn": 0
   },
   "2026-12": {
@@ -307,9 +307,9 @@
   }
  },
  "statusCounts": {
-  "declined": 5,
+  "declined": 6,
   "published": 6,
-  "underReview": 16,
+  "underReview": 15,
   "withdrawn": 1
  },
  "total": 28

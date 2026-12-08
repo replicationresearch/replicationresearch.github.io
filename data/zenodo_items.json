@@ -1,6 +1,31 @@
 [
  {
   "authors": [
+   "Janik Goltermann",
+   "Miriam Müller",
+   "Luisa Altegoer",
+   "Jens Mazei",
+   "Raphael Merz",
+   "Lukas Röseler"
+  ],
+  "belongsTo": {
+   "categories": [],
+   "section": "",
+   "title": "No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises: A critical reanalysis of Foody et al. (2013) and Foody et al. (2015)",
+   "urlPath": ""
+  },
+  "date": "2026-12-08",
+  "doi": "10.5281/zenodo.24974499",
+  "downloads": 0,
+  "fullTitle": "Replication Research Review Report for: No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises: A critical reanalysis of Foody et al. (2013) and Foody et al. (2015)",
+  "kind": "review",
+  "recordId": "24974499",
+  "title": "Replication Research Review Report",
+  "url": "https://zenodo.org/records/24974499",
+  "views": 0
+ },
+ {
+  "authors": [
    "Lukas Wallrich"
   ],
   "belongsTo": {
@@ -49,7 +74,7 @@
   "recordId": "24528298",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24528298",
-  "views": 21
+  "views": 30
  },
  {
   "authors": [
@@ -73,7 +98,7 @@
   "recordId": "24292480",
   "title": "Reproducibility Certificate for Kaicher et al., 2026",
   "url": "https://zenodo.org/records/24292480",
-  "views": 28
+  "views": 29
  },
  {
   "authors": [
@@ -111,7 +136,7 @@
   "belongsTo": null,
   "date": "2026-11-06",
   "doi": "10.5281/zenodo.24003823",
-  "downloads": 12,
+  "downloads": 13,
   "fullTitle": "Replication Research Review Report for: Mental Timing in Locomotion: Walking Across Real and Imagined Distances",
   "kind": "review",
   "recordId": "24003822",
@@ -158,13 +183,13 @@
   },
   "date": "2026-08-26",
   "doi": "10.5281/zenodo.22111148",
-  "downloads": 47,
+  "downloads": 48,
   "fullTitle": "R2 Review Report for: Debunking decreases mistaken causal inferences: A direct replication of Irving et al. (2022)",
   "kind": "review",
   "recordId": "22111148",
   "title": "R2 Review Report",
   "url": "https://zenodo.org/records/22111148",
-  "views": 84
+  "views": 85
  },
  {
   "authors": [
