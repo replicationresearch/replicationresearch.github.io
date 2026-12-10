@@ -1,5 +1,29 @@
 [
  {
+  "abstractHtml": "<p>This study aims to replicate empirical findings related to a new measure of passive/active social media use (SMU) that distinguishes social media use interactions with familiar online partners vs. online-only partners (Schwartz et al., 2024). This original study demonstrated small but significant associations between active SMU and internalizing symptoms with online-only partners (rs = .22-.27) during the global COVID-19 pandemic (Fall of 2021-Spring of 2022). The correlations between active SMU with familiar partners and internalizing symptoms, as well as passive SMU and internalizing symptoms, were not significantly different than zero. Active SMU with online-only partners was also strongly correlated with loneliness (rs = .48-.56). The original study of college students replicated results in a second cross-sectional study of 426 young emerging adults with similar effect sizes. Our objective was to partially replicate and extend this work in a sample of 141 young emerging adults in the Southeastern United States (81% BIPOC, 54% female, and 20% LGBTQ+) post-pandemic (Spring of 2025). Results showed that active SMU with online-only partners was not significantly associated with internalizing symptoms (r =.06). Although we did not have a measure of loneliness in this study, we did measure other potential upstream dimensional constructs, including trait negative affect, emotion dysregulation, sleep problems, and academic burnout, which were significantly correlated with active SMU with online-only partners (rs = .22-.32). In contrast, passive SMU and active SMU with familiar partners were not. These findings partially support the original study by suggesting that communication with online-only partners may represent a small but salient risk factor for internalizing symptoms through more upstream or proximal risk factors like negative affect, emotion dysregulation, sleep problems, and academic burnout in a non-global pandemic context. Future longitudinal research is needed to clarify the mechanisms linking communication with online-only partners to mental health and well-being and to replicate the original findings in relation to loneliness.</p>",
+  "authors": [
+   {
+    "affiliation": "",
+    "name": "Arabella Jones",
+    "orcid": ""
+   },
+   {
+    "affiliation": "",
+    "name": "Diana R. Samek",
+    "orcid": "https://orcid.org/0000-0001-9174-7166"
+   }
+  ],
+  "handlingEditor": "not yet assigned",
+  "id": "28",
+  "laySummary": "",
+  "preprintUrl": "https://doi.org/10.31235/osf.io/mzb8v_v1",
+  "prereviewUrl": "https://prereview.org/preprints/doi-10.31235-osf.io-mzb8v_v1/write-a-prereview",
+  "pubpeerUrl": "",
+  "status": "Initial Editorial Assessment",
+  "submissionDate": "2026-12-09",
+  "title": "Active Social Media Use with Familiar vs. Online-only Partners and Passive social media use, Links to Internalizing Symptoms, and Upstream Internalizing Symptom Risk:  A Replication Study"
+ },
+ {
   "abstractHtml": "<p>Loneliness has been a prevalent problem for older adults in the United States, and it continues to threaten the well-being of older adults as that population reaches historic sizes.  Loneliness is a growing population problem. In 2009, Theeke found almost 1 in 5 older Americans was lonely. Marital status and health factors predicted loneliness but other key variables, somewhat unexpectedly, did not. In this study, we replicate Theeke (2009)’s findings using 2020 data from the Health and Retirement Study. We sought to understand whether Theeke’s (2009) findings stand up over time given administrative changes to the parent study and changes in population factors. The current study’s findings have implications for efforts to replicate extant science and for understanding, what has been called, the loneliness epidemic in older Americans.</p>",
   "authors": [
    {
