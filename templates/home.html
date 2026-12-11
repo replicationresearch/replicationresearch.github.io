@@ -25,27 +25,28 @@
     <div class="section-head">
       <h2>Issues</h2>
     </div>
-    <div class="issue-feature issue-feature-follow">
+    <div class="issue-feature">
       <a href="{{ base }}announcements/164/" class="issue-cover">
         <img src="{{ base }}static/img/special-issue-ai-cover.png" alt="Special Issue on AI and Robustness">
       </a>
       <div class="issue-feature-body">
         <h3><a href="{{ base }}announcements/164/">Special Issue on AI and Robustness</a></h3>
-        <p>Replication Research invites abstracts for a special issue on
+        <p><em>Replication Research</em> invites abstracts for a special issue on
           Assessing Research Robustness with AI: Methods, Evidence, and
           Publishing. We welcome empirical, methodological, tutorial, review,
           and conceptual submissions from metascience and the disciplines R2
           covers, as standard manuscripts or Stage 1 Registered Reports.
           Abstracts (up to 500 words): 31 January 2027; full manuscripts
-          &amp; Stage 1 RRs: 31 May 2027. Editors: Lukas Röseler, Lukas
-          Wallrich, Susanne Adler, and Steven Verheyen.</p>
+          &amp; Stage 1 Registered Reports: 31 May 2027. Editors: Lukas Röseler,
+          Lukas Wallrich, Susanne Adler, and Steven Verheyen.</p>
         <p class="article-links">
-          <a class="pill pill-pdf" href="{{ base }}announcements/164/">Learn more</a>
+          <a class="pill pill-pdf" href="{{ base }}announcements/164/">Read more</a>
+          <a class="pill pill-download" href="https://docs.google.com/forms/d/e/1FAIpQLSdSR4j3xt6Uqbgo5RFFKoGUQtfMvjYLtKkkxFVqbunqozOpGA/viewform">Submit Abstract</a>
         </p>
       </div>
     </div>
     {% for issue in issues %}
-    <div class="issue-feature{% if not loop.first %} issue-feature-follow{% endif %}">
+    <div class="issue-feature issue-feature-follow">
       {% if issue.cover %}
       <a href="{{ base }}issues/{{ issue.id }}/" class="issue-cover">
         <img src="{{ issue.cover }}" alt="Cover of {{ issue.title }}">
