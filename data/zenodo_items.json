@@ -44,7 +44,7 @@
   "recordId": "24529001",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/24529001",
-  "views": 18
+  "views": 19
  },
  {
   "authors": [
@@ -74,7 +74,7 @@
   "recordId": "24528298",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24528298",
-  "views": 32
+  "views": 33
  },
  {
   "authors": [
@@ -125,7 +125,7 @@
   "recordId": "24292040",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24292040",
-  "views": 36
+  "views": 39
  },
  {
   "authors": [
@@ -136,7 +136,7 @@
   "belongsTo": null,
   "date": "2026-11-06",
   "doi": "10.5281/zenodo.24003823",
-  "downloads": 14,
+  "downloads": 15,
   "fullTitle": "Replication Research Review Report for: Mental Timing in Locomotion: Walking Across Real and Imagined Distances",
   "kind": "review",
   "recordId": "24003822",
@@ -183,7 +183,7 @@
   },
   "date": "2026-08-26",
   "doi": "10.5281/zenodo.22111148",
-  "downloads": 48,
+  "downloads": 49,
   "fullTitle": "R2 Review Report for: Debunking decreases mistaken causal inferences: A direct replication of Irving et al. (2022)",
   "kind": "review",
   "recordId": "22111148",
@@ -205,7 +205,7 @@
   },
   "date": "2026-08-13",
   "doi": "10.5281/zenodo.21807707",
-  "downloads": 57,
+  "downloads": 58,
   "fullTitle": "R2 Reproducibility Certificate (AI) for: Reproduction and Replication of an Adversarial Stylometry Experiment",
   "kind": "certificate",
   "recordId": "21807707",
