@@ -306,6 +306,35 @@ h1, h2, h3, h4 { font-family: var(--serif); line-height: 1.25; color: var(--ink)
 .issue-cover img, .issue-cover-lg {
   border-radius: var(--radius); box-shadow: var(--shadow); display: block;
 }
+/* Hover-zoom issue covers purely to the left (pinned at right top so the
+   enlarged cover never overlaps the text column or heading above), and only
+   when the viewport is wide enough to leave open margin to the left of .wrap
+   (inner width 1072px; each step keeps >=17px clearance from the left edge). */
+a.issue-cover { position: relative; display: block; }
+a.issue-cover img {
+  transform-origin: right top;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 1240px) {
+  a.issue-cover { --cover-zoom: 1.6; }
+  a.issue-cover:hover, a.issue-cover:focus-visible { z-index: 20; }
+  a.issue-cover:hover img, a.issue-cover:focus-visible img {
+    transform: scale(var(--cover-zoom));
+    box-shadow: 0 10px 28px rgba(28, 39, 51, .18);
+  }
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 1360px) {
+  a.issue-cover { --cover-zoom: 2.15; }
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 1500px) {
+  a.issue-cover { --cover-zoom: 2.75; }
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 1640px) {
+  a.issue-cover { --cover-zoom: 3.3; }
+}
+@media (prefers-reduced-motion: reduce) {
+  a.issue-cover img { transition: none; }
+}
 .issue-feature-body h3 { font-size: 1.35rem; margin: 0 0 .3rem; }
 /* An issue with no cover (issue.cover falsy) renders no first grid item, so
    .issue-feature-body ends up alone in the 110px/1fr grid and would
