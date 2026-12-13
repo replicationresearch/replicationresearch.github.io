@@ -16,7 +16,7 @@
   },
   "date": "2026-12-08",
   "doi": "10.5281/zenodo.24974499",
-  "downloads": 7,
+  "downloads": 8,
   "fullTitle": "Replication Research Review Report for: No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises: A critical reanalysis of Foody et al. (2013) and Foody et al. (2015)",
   "kind": "review",
   "recordId": "24974499",
@@ -44,7 +44,7 @@
   "recordId": "24529001",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/24529001",
-  "views": 22
+  "views": 24
  },
  {
   "authors": [
@@ -74,7 +74,7 @@
   "recordId": "24528298",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24528298",
-  "views": 35
+  "views": 36
  },
  {
   "authors": [
@@ -119,7 +119,7 @@
   },
   "date": "2026-11-16",
   "doi": "10.5281/zenodo.24292040",
-  "downloads": 14,
+  "downloads": 15,
   "fullTitle": "Replication Research Review Report for: Are Redundant Labels Helpful during Category Learning?",
   "kind": "review",
   "recordId": "24292040",
@@ -164,7 +164,7 @@
   "recordId": "22111340",
   "title": "R2 Reproducibility Certificate (Human + AI)",
   "url": "https://zenodo.org/records/22111340",
-  "views": 68
+  "views": 69
  },
  {
   "authors": [
@@ -231,12 +231,12 @@
   },
   "date": "2026-08-05",
   "doi": "10.5281/zenodo.21807854",
-  "downloads": 57,
+  "downloads": 58,
   "fullTitle": "R2 Review Report for: Reproduction and Replication of an Adversarial Stylometry Experiment",
   "kind": "review",
   "recordId": "21807854",
   "title": "R2 Review Report",
   "url": "https://zenodo.org/records/21807854",
-  "views": 113
+  "views": 117
  }
 ]
