@@ -1,5 +1,34 @@
 [
  {
+  "abstractHtml": "<p>Vestibular signals are increasingly recognized to contribute to higher-order cognition such as spatial memory\nor navigation. Van Elk and Blanke (2014) found evidence that vestibular stimulation modulates mental\nself-rotation. This study aims to replicate and expand this finding. Twenty participants performed a mental\nself-rotation task while seated in a chair that rotated alternately in clockwise and counterclockwise directions.\nEach participant completed trials during both the acceleration and deceleration phases of the chair rotation.\nDuring the acceleration phase, an interaction was observed between chair rotation direction and implied\nmental self-rotation direction, indicating a congruency effect: Reaction times were faster when the direction\nof the implied mental self-rotation matched the direction of the chair rotation during the acceleration phase.\nThe congruency effect was not found in the deceleration phase. These findings are consistent with those of\nthe original study. Furthermore, we found a three-way interaction between chair rotation direction, implied\nmental body rotation direction, and rotational phase not examined in the original study. This suggests that\nthe interaction previously noted varies between the acceleration and deceleration phases. Our findings support\nthe notion that vestibular stimulation modulates mental self-rotation but also highlight the impact of the\nrotational phase on this process. Using an adapted paradigm of this task could shed light on the mechanisms\nunderlying this phase dependence, such as vestibular time constants or the reversed vestibular signal during\ndeceleration.</p>",
+  "authors": [
+   {
+    "affiliation": "",
+    "name": "Sarah Schnyder",
+    "orcid": "https://orcid.org/0009-0001-4497-120X"
+   },
+   {
+    "affiliation": "",
+    "name": "Gerda Wyssen",
+    "orcid": ""
+   },
+   {
+    "affiliation": "",
+    "name": "Matthias Ertl",
+    "orcid": ""
+   }
+  ],
+  "handlingEditor": "not yet assigned",
+  "id": "29",
+  "laySummary": "",
+  "preprintUrl": "https://doi.org/10.31234/osf.io/eb87d_v2",
+  "prereviewUrl": "https://prereview.org/preprints/doi-10.31234-osf.io-eb87d_v2/write-a-prereview",
+  "pubpeerUrl": "",
+  "status": "Initial Editorial Assessment",
+  "submissionDate": "2026-12-14",
+  "title": "Mental Self-Rotation During Passive Whole-Body Rotation: A Replication of van Elk & Blanke (2014)"
+ },
+ {
   "abstractHtml": "<p>This study aims to replicate empirical findings related to a new measure of passive/active social media use (SMU) that distinguishes social media use interactions with familiar online partners vs. online-only partners (Schwartz et al., 2024). This original study demonstrated small but significant associations between active SMU and internalizing symptoms with online-only partners (rs = .22-.27) during the global COVID-19 pandemic (Fall of 2021-Spring of 2022). The correlations between active SMU with familiar partners and internalizing symptoms, as well as passive SMU and internalizing symptoms, were not significantly different than zero. Active SMU with online-only partners was also strongly correlated with loneliness (rs = .48-.56). The original study of college students replicated results in a second cross-sectional study of 426 young emerging adults with similar effect sizes. Our objective was to partially replicate and extend this work in a sample of 141 young emerging adults in the Southeastern United States (81% BIPOC, 54% female, and 20% LGBTQ+) post-pandemic (Spring of 2025). Results showed that active SMU with online-only partners was not significantly associated with internalizing symptoms (r =.06). Although we did not have a measure of loneliness in this study, we did measure other potential upstream dimensional constructs, including trait negative affect, emotion dysregulation, sleep problems, and academic burnout, which were significantly correlated with active SMU with online-only partners (rs = .22-.32). In contrast, passive SMU and active SMU with familiar partners were not. These findings partially support the original study by suggesting that communication with online-only partners may represent a small but salient risk factor for internalizing symptoms through more upstream or proximal risk factors like negative affect, emotion dysregulation, sleep problems, and academic burnout in a non-global pandemic context. Future longitudinal research is needed to clarify the mechanisms linking communication with online-only partners to mental health and well-being and to replicate the original findings in relation to loneliness.</p>",
   "authors": [
    {
