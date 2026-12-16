@@ -22,7 +22,7 @@
   "recordId": "24974499",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24974499",
-  "views": 6
+  "views": 7
  },
  {
   "authors": [
@@ -38,13 +38,13 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24529001",
-  "downloads": 29,
+  "downloads": 61,
   "fullTitle": "R2 Reproducibility Certificate (AI) for: Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "certificate",
   "recordId": "24529001",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/24529001",
-  "views": 26
+  "views": 27
  },
  {
   "authors": [
@@ -98,7 +98,7 @@
   "recordId": "24292480",
   "title": "Reproducibility Certificate for Kaicher et al., 2026",
   "url": "https://zenodo.org/records/24292480",
-  "views": 33
+  "views": 34
  },
  {
   "authors": [
@@ -158,7 +158,7 @@
   },
   "date": "2026-08-26",
   "doi": "10.5281/zenodo.22111340",
-  "downloads": 84,
+  "downloads": 88,
   "fullTitle": "R2 Reproducibility Certificate (Human + AI) for: Debunking decreases mistaken causal inferences: A direct replication of Irving et al. (2022)",
   "kind": "certificate",
   "recordId": "22111340",
@@ -237,6 +237,6 @@
   "recordId": "21807854",
   "title": "R2 Review Report",
   "url": "https://zenodo.org/records/21807854",
-  "views": 118
+  "views": 119
  }
 ]
