@@ -38,13 +38,13 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24529001",
-  "downloads": 18,
+  "downloads": 29,
   "fullTitle": "R2 Reproducibility Certificate (AI) for: Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "certificate",
   "recordId": "24529001",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/24529001",
-  "views": 25
+  "views": 26
  },
  {
   "authors": [
@@ -68,7 +68,7 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24528298",
-  "downloads": 14,
+  "downloads": 15,
   "fullTitle": "Replication Research Review Report for:  Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "review",
   "recordId": "24528298",
@@ -92,13 +92,13 @@
   },
   "date": "2026-11-16",
   "doi": "10.5281/zenodo.24292480",
-  "downloads": 14,
+  "downloads": 15,
   "fullTitle": "Reproducibility Certificate for Kaicher et al., 2026",
   "kind": "certificate",
   "recordId": "24292480",
   "title": "Reproducibility Certificate for Kaicher et al., 2026",
   "url": "https://zenodo.org/records/24292480",
-  "views": 31
+  "views": 33
  },
  {
   "authors": [
@@ -119,13 +119,13 @@
   },
   "date": "2026-11-16",
   "doi": "10.5281/zenodo.24292040",
-  "downloads": 15,
+  "downloads": 16,
   "fullTitle": "Replication Research Review Report for: Are Redundant Labels Helpful during Category Learning?",
   "kind": "review",
   "recordId": "24292040",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24292040",
-  "views": 40
+  "views": 41
  },
  {
   "authors": [
@@ -136,13 +136,13 @@
   "belongsTo": null,
   "date": "2026-11-06",
   "doi": "10.5281/zenodo.24003823",
-  "downloads": 15,
+  "downloads": 16,
   "fullTitle": "Replication Research Review Report for: Mental Timing in Locomotion: Walking Across Real and Imagined Distances",
   "kind": "review",
   "recordId": "24003822",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24003823",
-  "views": 22
+  "views": 23
  },
  {
   "authors": [
@@ -158,7 +158,7 @@
   },
   "date": "2026-08-26",
   "doi": "10.5281/zenodo.22111340",
-  "downloads": 80,
+  "downloads": 84,
   "fullTitle": "R2 Reproducibility Certificate (Human + AI) for: Debunking decreases mistaken causal inferences: A direct replication of Irving et al. (2022)",
   "kind": "certificate",
   "recordId": "22111340",
@@ -183,7 +183,7 @@
   },
   "date": "2026-08-26",
   "doi": "10.5281/zenodo.22111148",
-  "downloads": 49,
+  "downloads": 51,
   "fullTitle": "R2 Review Report for: Debunking decreases mistaken causal inferences: A direct replication of Irving et al. (2022)",
   "kind": "review",
   "recordId": "22111148",
@@ -211,7 +211,7 @@
   "recordId": "21807707",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/21807707",
-  "views": 86
+  "views": 87
  },
  {
   "authors": [

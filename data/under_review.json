@@ -53,50 +53,6 @@
   "title": "Active Social Media Use with Familiar vs. Online-only Partners and Passive social media use, Links to Internalizing Symptoms, and Upstream Internalizing Symptom Risk:  A Replication Study"
  },
  {
-  "abstractHtml": "<p>Loneliness has been a prevalent problem for older adults in the United States, and it continues to threaten the well-being of older adults as that population reaches historic sizes.  Loneliness is a growing population problem. In 2009, Theeke found almost 1 in 5 older Americans was lonely. Marital status and health factors predicted loneliness but other key variables, somewhat unexpectedly, did not. In this study, we replicate Theeke (2009)’s findings using 2020 data from the Health and Retirement Study. We sought to understand whether Theeke’s (2009) findings stand up over time given administrative changes to the parent study and changes in population factors. The current study’s findings have implications for efforts to replicate extant science and for understanding, what has been called, the loneliness epidemic in older Americans.</p>",
-  "authors": [
-   {
-    "affiliation": "",
-    "name": "Daniel S. Lee",
-    "orcid": ""
-   },
-   {
-    "affiliation": "",
-    "name": "Patrick C. Arp",
-    "orcid": ""
-   },
-   {
-    "affiliation": "",
-    "name": "Chuxuan Sun",
-    "orcid": ""
-   },
-   {
-    "affiliation": "",
-    "name": "Sheel Trivedi",
-    "orcid": ""
-   },
-   {
-    "affiliation": "",
-    "name": "Emily Yam",
-    "orcid": ""
-   },
-   {
-    "affiliation": "",
-    "name": "Shana D. Stites",
-    "orcid": ""
-   }
-  ],
-  "handlingEditor": "not yet assigned",
-  "id": "27",
-  "laySummary": "",
-  "preprintUrl": "https://hdl.handle.net/20.500.14332/62226.2",
-  "prereviewUrl": "",
-  "pubpeerUrl": "",
-  "status": "Pre-Review Revision",
-  "submissionDate": "2026-11-28",
-  "title": "Replication Study: Predictors of Loneliness in U.S. Adults Over Age Sixty-Five"
- },
- {
   "abstractHtml": "<p>The original study by Brough et al. (2024) investigates how social biases may influence automatic word retrieval mechanisms during sentence production. Across several experimental studies, the authors observe significant ‘like me’ effects, whereby speakers preferentially mention people who share their own race and gender first and faster than out‑group members. Psycholinguistic manipulations show that the effect does not vary across grammatical constructions. We conducted a computational reproduction using the authors’ original raw data and R scripts and performed multiple robustness checks (alternative model specifications, alternative exclusion criteria, etc.). We conclude that the findings reported in Brough et al. (2024) are computationally reproducible using the authors’ original scripts with some minor adjustments and additions. We also found them to be robust to our modifications. However, the reported effects supporting the paper’s main claims are very small, which the article does not make sufficiently clear and no correction for multiple testing appears to have been applied. Moreover, the reported analyses for Studies 2 and 3 differ considerably from the preregistered ones and the key multi-study analysis does not appear to have been preregistered. To facilitate future repetitive research and cumulative endeavours, we formulate a number of recommendations including clearly distinguishing confirmatory from exploratory analyses, transparently reporting deviations from preregistered analysis plans, and consistently reporting effect sizes in interpretable units.</p>",
   "authors": [
    {
@@ -131,7 +87,7 @@
   "preprintUrl": "https://doi.org/10.5281/zenodo.24526241",
   "prereviewUrl": "https://prereview.org/preprints/doi-10.5281-zenodo.24526241/write-a-prereview",
   "pubpeerUrl": "",
-  "status": "Inviting Reviewers",
+  "status": "Under review (1st round)",
   "submissionDate": "2026-11-25",
   "title": "Testing the reproducibility and robustness of \"Cognitive causes of 'like me' race and gender biases in human language production\""
  },
@@ -169,7 +125,7 @@
   "preprintUrl": "",
   "prereviewUrl": "",
   "pubpeerUrl": "",
-  "status": "Pre-Review Revision",
+  "status": "Pre-Review Revision (2nd round)",
   "submissionDate": "2026-11-17",
   "title": "Shinskey Decalage"
  },
