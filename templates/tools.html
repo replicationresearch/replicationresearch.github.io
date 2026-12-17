@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Tools · {{ journal.name }}{% endblock %}
+{% block description %}Experimental tools built and used around {{ journal.name }} to support high quality and efficient editorial and reproducibility workflows.{% endblock %}
+{% block content %}
+<div class="wrap page-body">
+  <nav class="breadcrumbs"><a href="{{ base }}">Home</a> / <span>Tools</span></nav>
+  <h1 class="page-heading">Tools</h1>
+
+  <p class="network-intro">We have been experimenting with different tools —
+    for fun, and to ensure high quality while keeping editorial and
+    reproducibility workflows efficient. Below is a collection of tools we
+    build, test, and use around <em>Replication Research</em>.</p>
+
+  <div class="resource-grid">
+    {% for tool in tools %}
+    <a class="resource-card" href="{{ tool.url }}">
+      <h3>{{ tool.title }}</h3>
+      <p>{{ tool.blurb }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}
