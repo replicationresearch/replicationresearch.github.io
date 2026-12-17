@@ -186,48 +186,56 @@ REVIEWER_RESOURCES = [
 TOOLS = [
     {
         "title": "Initial check",
+        "img": "initialcheck.png",
         "blurb": "Desk-stage screening workflow and published initial "
                  "editorial checks for R2 submissions.",
         "url": "https://www.replicationresearch.org/initialcheck/index.html",
     },
     {
         "title": "Synthetic data generator",
+        "img": "synth.png",
         "blurb": "Create privacy-preserving synthetic datasets when raw "
                  "human-subjects data cannot be shared.",
         "url": "https://www.replicationresearch.org/synth/",
     },
     {
         "title": "Issue Images generator",
+        "img": "r2i2.png",
         "blurb": "Procedural cover-image generator (R2I2) for annual volumes "
                  "and special issues.",
         "url": "https://www.replicationresearch.org/r2i2/",
     },
     {
         "title": "Reviewer browser",
+        "img": "reviewer-browser.png",
         "blurb": "Search and filter potential reviewers from FORRT by "
                  "research topics, methods, and roles.",
         "url": "https://lukaswallrich.github.io/forrt-reviewer-browser/",
     },
     {
         "title": "Manuscript Maker",
-        "blurb": "Experimental tool for drafting and previewing structured "
-                 "replication manuscripts.",
+        "img": "manuscriptmaker.png",
+        "blurb": "Typeset and preview .docx, .pdf, Markdown, or LaTeX "
+                 "manuscripts in the Replication Research design.",
         "url": "https://lukasroeseler.github.io/manuscriptmaker/preview/",
     },
     {
         "title": "Dissemination Dashboard",
+        "img": "r2d2.png",
         "blurb": "Bibliometrics, altmetrics, and OJS usage statistics (R2D2) "
                  "for published R2 articles.",
         "url": "https://lukasroeseler.github.io/r2d2/",
     },
     {
         "title": "ReproCrowd",
+        "img": "reprocrowd.png",
         "blurb": "FORRT's crowdsourced platform for running and documenting "
                  "numerical reproductions.",
         "url": "https://forrt.org/reprocrowd/",
     },
     {
         "title": "Manuscriptchecker",
+        "img": "manuscriptchecker.png",
         "blurb": "Automated meta-scientific quality checks for manuscripts "
                  "(MüCOS).",
         "url": "https://www.replicationresearch.org/manuscriptchecker/",

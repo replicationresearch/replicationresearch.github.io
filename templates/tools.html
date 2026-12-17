@@ -11,11 +11,18 @@
     reproducibility workflows efficient. Below is a collection of tools we
     build, test, and use around <em>Replication Research</em>.</p>
 
-  <div class="resource-grid">
+  <div class="tools-grid">
     {% for tool in tools %}
-    <a class="resource-card" href="{{ tool.url }}">
-      <h3>{{ tool.title }}</h3>
-      <p>{{ tool.blurb }}</p>
+    <a class="tool-card" href="{{ tool.url }}">
+      {% if tool.img %}
+      <div class="tool-thumb">
+        <img src="{{ base }}static/img/tools/{{ tool.img }}" alt="Preview of {{ tool.title }}" loading="lazy" width="800" height="500">
+      </div>
+      {% endif %}
+      <div class="tool-card-body">
+        <h3>{{ tool.title }}</h3>
+        <p>{{ tool.blurb }}</p>
+      </div>
     </a>
     {% endfor %}
   </div>

@@ -844,6 +844,30 @@ a.issue-cover img {
 .resource-card h3 { font-size: 1.02rem; margin: 0 0 .35rem; color: var(--accent-dark); }
 .resource-card p { font-size: .88rem; color: var(--ink-soft); margin: 0; }
 
+/* Tools page: screenshot thumbnail cards */
+.tools-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.4rem; margin: 1.6rem 0 2.4rem;
+}
+.tool-card {
+  display: flex; flex-direction: column; background: #fff;
+  border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden;
+  text-decoration: none !important; color: var(--ink);
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+.tool-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+.tool-thumb {
+  aspect-ratio: 16 / 10; background: var(--bg-alt);
+  border-bottom: 1px solid var(--rule); overflow: hidden;
+}
+.tool-thumb img {
+  width: 100%; height: 100%; display: block;
+  object-fit: cover; object-position: top center;
+}
+.tool-card-body { padding: 1rem 1.2rem 1.2rem; }
+.tool-card-body h3 { font-size: 1.05rem; margin: 0 0 .35rem; color: var(--accent-dark); }
+.tool-card-body p { font-size: .88rem; color: var(--ink-soft); margin: 0; }
+
 /* Long guide content (Submissions page only): a sticky table of contents
    plus collapsible sections, so the page is scannable instead of one long
    wall of text. */
