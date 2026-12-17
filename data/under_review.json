@@ -1,5 +1,29 @@
 [
  {
+  "abstractHtml": "<p>This preprint of a stage 1 registered replication report has been submitted. Subsequent versions of this manuscript may incorporate changes resulting from theongoing peer review process.</p>",
+  "authors": [
+   {
+    "affiliation": "",
+    "name": "Salome Li G. M. Keintzel",
+    "orcid": "0000-0003-2692-0115"
+   },
+   {
+    "affiliation": "",
+    "name": "Constantin Tobias Alexander Wiegand",
+    "orcid": "0009-0001-0038-6009"
+   }
+  ],
+  "handlingEditor": "",
+  "id": "30",
+  "laySummary": "",
+  "preprintUrl": "https://doi.org/10.5281/zenodo.25243456",
+  "prereviewUrl": "https://prereview.org/preprints/doi-10.5281-zenodo.25243456/write-a-prereview",
+  "pubpeerUrl": "",
+  "status": "Initial Editorial Assessment",
+  "submissionDate": "2026-12-16",
+  "title": "Selecting Random Effects in Linear Mixed-Effects Models: Keep it Fittable - a Replication and Generalization of Matuschek et al. (2017)"
+ },
+ {
   "abstractHtml": "<p>Vestibular signals are increasingly recognized to contribute to higher-order cognition such as spatial memory\nor navigation. Van Elk and Blanke (2014) found evidence that vestibular stimulation modulates mental\nself-rotation. This study aims to replicate and expand this finding. Twenty participants performed a mental\nself-rotation task while seated in a chair that rotated alternately in clockwise and counterclockwise directions.\nEach participant completed trials during both the acceleration and deceleration phases of the chair rotation.\nDuring the acceleration phase, an interaction was observed between chair rotation direction and implied\nmental self-rotation direction, indicating a congruency effect: Reaction times were faster when the direction\nof the implied mental self-rotation matched the direction of the chair rotation during the acceleration phase.\nThe congruency effect was not found in the deceleration phase. These findings are consistent with those of\nthe original study. Furthermore, we found a three-way interaction between chair rotation direction, implied\nmental body rotation direction, and rotational phase not examined in the original study. This suggests that\nthe interaction previously noted varies between the acceleration and deceleration phases. Our findings support\nthe notion that vestibular stimulation modulates mental self-rotation but also highlight the impact of the\nrotational phase on this process. Using an adapted paradigm of this task could shed light on the mechanisms\nunderlying this phase dependence, such as vestibular time constants or the reversed vestibular signal during\ndeceleration.</p>",
   "authors": [
    {
@@ -168,7 +192,7 @@
   "title": "Volmer Framing"
  },
  {
-  "abstractHtml": "<p>We conducted a direct replication of Drew et al. (2017). The experiment examines visualsearch behavior, including eye movements, when participants are looking for one of manymemorized objects. The original experiment found that the search strategy for this kind ofsearch, called hybrid search, involves “one visual search [and] many memory searches.” Ourreplication (N=38) finds strong agreement with the original (N=14) results. As the number ofmemorized objects increases, participants fixate longer on each individual object. Furthermore,refixations are generally rare, with fewer than half of the visual items refixated during search.We conducted this replication as part of the course Research Methods in Cognitive Science atVassar College, and we briefly discuss the pedagogical framing of this work.</p>",
+  "abstractHtml": "<p>We conducted a direct replication of Drew et al. (2017). The experiment examines visual\nsearch behavior, including eye movements, when participants are looking for one of many\nmemorized objects. The original experiment found that the search strategy for this kind of\nsearch, called hybrid search, involves “one visual search [and] many memory searches.” Our\nreplication (N=38) finds strong agreement with the original (N=14) results. As the number of\nmemorized objects increases, participants fixate longer on each individual object. Furthermore,\nrefixations are generally rare, with fewer than half of the visual items refixated during search.\nWe conducted this replication as part of the course Research Methods in Cognitive Science at\nVassar College, and we briefly discuss the pedagogical framing of this work.</p>",
   "authors": [
    {
     "affiliation": "",
