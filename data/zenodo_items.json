@@ -16,7 +16,7 @@
   },
   "date": "2026-12-08",
   "doi": "10.5281/zenodo.24974499",
-  "downloads": 8,
+  "downloads": 9,
   "fullTitle": "Replication Research Review Report for: No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises: A critical reanalysis of Foody et al. (2013) and Foody et al. (2015)",
   "kind": "review",
   "recordId": "24974499",
@@ -38,13 +38,13 @@
   },
   "date": "2026-11-25",
   "doi": "10.5281/zenodo.24529001",
-  "downloads": 61,
+  "downloads": 65,
   "fullTitle": "R2 Reproducibility Certificate (AI) for: Too Soon to Dismiss? A Reanalysis of Forster and Neugebauer (2024) Highlighting the Role of Effect Heterogeneity in Evaluating Factorial Surveys",
   "kind": "certificate",
   "recordId": "24529001",
   "title": "R2 Reproducibility Certificate (AI)",
   "url": "https://zenodo.org/records/24529001",
-  "views": 30
+  "views": 32
  },
  {
   "authors": [
@@ -142,7 +142,7 @@
   "recordId": "24003822",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24003823",
-  "views": 23
+  "views": 25
  },
  {
   "authors": [

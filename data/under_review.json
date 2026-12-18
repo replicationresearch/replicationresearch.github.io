@@ -13,13 +13,13 @@
     "orcid": "0009-0001-0038-6009"
    }
   ],
-  "handlingEditor": "",
+  "handlingEditor": "Lukas Wallrich",
   "id": "30",
   "laySummary": "",
   "preprintUrl": "https://doi.org/10.5281/zenodo.25243456",
   "prereviewUrl": "https://prereview.org/preprints/doi-10.5281-zenodo.25243456/write-a-prereview",
   "pubpeerUrl": "",
-  "status": "Initial Editorial Assessment",
+  "status": "Pre-Review Revision",
   "submissionDate": "2026-12-16",
   "title": "Selecting Random Effects in Linear Mixed-Effects Models: Keep it Fittable - a Replication and Generalization of Matuschek et al. (2017)"
  },
