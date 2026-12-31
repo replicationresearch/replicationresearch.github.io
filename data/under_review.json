@@ -514,25 +514,6 @@
   "title": "Educational Systems and the Trade-Off between Labour Market Allocation and Equality of Educational Opportunity. A replication of Bol and van de Werfhorst (2013)"
  },
  {
-  "abstractHtml": "<p>The evidential link between Relational Frame Theory (RFT) and Acceptance and Commitment Therapy (ACT) is a matter of on-going debate. Foody et al. (2013) is frequently cited as evidence for ACT’s concept of Self-as-Context and as evidence for the ties between ACT’s middle level clinical terms and the more basic account of language and cognition provided by RFT. However, the failed replication study by Foody et al. (2015) typically goes uncited. Given their importance, I critically re-evaluate the results of both articles. I found several issues, the most important of which was that the central claim does not correspond with the reported analyses. When I extracted summary statistics from both studies and used them to conducte a multiverse analysis, that mapped directly onto the original claim (i.e., that the hierarchy condition reduced distress more than the distinction condition), null results were found under every set of conditions. Taken together, results illustrate how weak or flawed research practices and uncritical citation of results can hinder cumulative science and evidence based clinical practice.</p>",
-  "authors": [
-   {
-    "affiliation": "",
-    "name": "Ian Hussey",
-    "orcid": "https://orcid.org/0000-0001-8906-7559"
-   }
-  ],
-  "handlingEditor": "Janik Goltermann",
-  "id": "2",
-  "laySummary": "This paper examines whether a well-known therapy, Acceptance and Commitment Therapy (ACT), is truly supported by a theory about how people think and use language. An earlier study is often cited as strong evidence for this link, but a later study that tried to repeat the findings and didn’t get the same results is often overlooked. The author took a look at both studies and found that the main conclusion of the original study doesn’t seem to match what the data actually show. Then, the author used a “multiverse analysis” to explore all the different choices researchers could make when analyzing results. Across all of these choices, the same result appeared every time: there was no clear evidence supporting the original claim.",
-  "preprintUrl": "https://doi.org/10.31234/osf.io/ab7de_v5",
-  "prereviewUrl": "https://prereview.org/preprints/doi-10.31234-osf.io-ab7de_v5/write-a-prereview",
-  "pubpeerUrl": "https://pubpeer.com/publications/10D7996575B6B0A1254EBA83E887F8#0",
-  "status": "Copy-Editing",
-  "submissionDate": "2026-02-03",
-  "title": "No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises: A critical reanalysis of Foody et al. (2013) and Foody et al. (2015)"
- },
- {
   "abstractHtml": "<p>Abstract\n                <p>\n                  The decoy effect occurs when adding an inferior third option biases choice between two others, even though the decoy is rarely chosen. While robust in value-based decisions, evidence in perceptual tasks is mixed. Using the rhesus-macaque paradigm from Parrish et al. (2015), we tested whether a perceptual decoy effect generalizes to humans. Participants (\n                  <em>n</em>\n                  = 50) completed 400 trials. Contrary to our preregistered prediction, we found no reliable decoy effect. Accuracy improved on the hardest trials (Level 1) when a decoy was present, response times were slower in decoy conditions than baseline, and accuracy was higher for tall versus wide rectangles, consistent with the vertical–horizontal asymmetry. The relatively wide spacing of stimuli may have reduced grouping and attentional clustering; because spacing was not manipulated, this remains a hypothesis for future tests. Results suggest that context effects in perceptual choice operate under narrower boundary conditions than in value-based domains.\n                </p></p>",
   "authors": [
    {

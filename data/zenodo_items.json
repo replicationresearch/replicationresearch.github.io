@@ -1,6 +1,32 @@
 [
  {
   "authors": [
+   "Miriam Müller",
+   "Lukas Röseler",
+   "Lukas Wallrich"
+  ],
+  "belongsTo": {
+   "categories": [
+    "Psychology",
+    "Mental health",
+    "Quantitative Methods"
+   ],
+   "section": "Multiverse Analyses and Many Analyst Studies",
+   "title": "No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises",
+   "urlPath": "9337"
+  },
+  "date": "2026-12-31",
+  "doi": "10.5281/zenodo.25835062",
+  "downloads": 0,
+  "fullTitle": "R2 Reproducibility Certificate (Human + AI) for: No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises: A critical reanalysis of Foody et al. (2013) and Foody et al. (2015)",
+  "kind": "certificate",
+  "recordId": "25835062",
+  "title": "R2 Reproducibility Certificate (Human + AI)",
+  "url": "https://zenodo.org/records/25835062",
+  "views": 0
+ },
+ {
+  "authors": [
    "Janik Goltermann",
    "Miriam Müller",
    "Luisa Altegoer",
@@ -9,20 +35,24 @@
    "Lukas Röseler"
   ],
   "belongsTo": {
-   "categories": [],
-   "section": "",
-   "title": "No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises: A critical reanalysis of Foody et al. (2013) and Foody et al. (2015)",
-   "urlPath": ""
+   "categories": [
+    "Psychology",
+    "Mental health",
+    "Quantitative Methods"
+   ],
+   "section": "Multiverse Analyses and Many Analyst Studies",
+   "title": "No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises",
+   "urlPath": "9337"
   },
   "date": "2026-12-08",
   "doi": "10.5281/zenodo.24974499",
-  "downloads": 13,
+  "downloads": 16,
   "fullTitle": "Replication Research Review Report for: No evidence of differences between hierarchical versus distinction relations in self-based ACT exercises: A critical reanalysis of Foody et al. (2013) and Foody et al. (2015)",
   "kind": "review",
   "recordId": "24974499",
   "title": "Replication Research Review Report",
   "url": "https://zenodo.org/records/24974499",
-  "views": 9
+  "views": 13
  },
  {
   "authors": [

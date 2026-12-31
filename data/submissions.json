@@ -18,8 +18,8 @@
    "date": "2026-02-03",
    "id": "2",
    "month": "2026-02",
-   "publishedDoi": "",
-   "status": "underReview"
+   "publishedDoi": "10.17879/replicationresearch-2026-9337",
+   "status": "published"
   },
   {
    "date": "2026-02-25",
@@ -262,8 +262,8 @@
   },
   "2026-02": {
    "declined": 0,
-   "published": 0,
-   "underReview": 2,
+   "published": 1,
+   "underReview": 1,
    "withdrawn": 0
   },
   "2026-03": {
@@ -329,8 +329,8 @@
  },
  "statusCounts": {
   "declined": 6,
-  "published": 6,
-  "underReview": 18,
+  "published": 7,
+  "underReview": 17,
   "withdrawn": 1
  },
  "total": 31
